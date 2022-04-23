@@ -1,5 +1,14 @@
 # How do you install Lorainne?
 
+## First Method: Run Executables
+
+1. Go to https://github.com/CraftYun83/Lorainne/releases
+2. Go to the latest release
+3. Click on the executable for your OS (This will download it)
+4. Run the executable (the way to do this may vary based on your OS)
+
+## Second Method: Run NodeJS Source Code
+
 1. Download lorainne.js
 - Go to https://github.com/CraftYun83/Lorainne
 - Press on "lorainne.js"
